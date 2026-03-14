@@ -944,3 +944,16 @@
     }
   }
 
+
+.gallery-img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    transition: all 0.5s ease;
+}
+.modalImage {
+    height: 650px;
+    width: 350px !important;
+    margin: auto;
+
+}
